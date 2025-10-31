@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T16:08:51 IST" name="Suite" finished-at="2025-10-28T16:10:38 IST" duration-ms="107212">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T16:08:51 IST" name="Test" finished-at="2025-10-28T16:10:38 IST" duration-ms="107212">
+      <class name="com.creatio.crm.application.tests.ApplicationTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:08:51 IST" name="setupReport" finished-at="2025-10-28T16:08:51 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:08:51 IST" name="setBrowser" finished-at="2025-10-28T16:09:00 IST" duration-ms="8330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBrowser -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:00 IST" name="initializePageObjects" finished-at="2025-10-28T16:09:00 IST" depends-on-methods="com.creatio.crm.framework.base.BasePage.setBrowser" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="verifycookiespopup()[pri:1, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:00 IST" name="verifycookiespopup" finished-at="2025-10-28T16:09:49 IST" duration-ms="49426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifycookiespopup -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:49 IST" name="closeBrowser" finished-at="2025-10-28T16:09:49 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setBrowser(java.lang.String)[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:50 IST" name="setBrowser" finished-at="2025-10-28T16:09:56 IST" duration-ms="6157" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBrowser -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:56 IST" name="initializePageObjects" finished-at="2025-10-28T16:09:56 IST" depends-on-methods="com.creatio.crm.framework.base.BasePage.setBrowser" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="verifyCookiesPopUpContent(java.lang.String)[pri:2, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:09:56 IST" name="verifyCookiesPopUpContent" data-provider="data" finished-at="2025-10-28T16:10:38 IST" duration-ms="42549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[We may use cookies and similar technologies to collect information about the ways you interact with and use the website, to support and enhance features and functionality, to monitor performance, to personalize content and experiences, for marketing and analytics, and for other lawful purposes. We also may share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. Please, see more details on the "About" tab ]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCookiesPopUpContent -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.creatio.crm.application.tests.ApplicationTest@50caa560]" started-at="2025-10-28T16:10:38 IST" name="closeBrowser" finished-at="2025-10-28T16:10:38 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.creatio.crm.application.tests.ApplicationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
